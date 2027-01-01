@@ -1,0 +1,10 @@
+# Entorno virtual y cachés de Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secretos (salt) de cada documento: NUNCA deben subirse
+*.secreto
+
+# Generado por desplegar.py; depende del nodo local
+despliegue.json
